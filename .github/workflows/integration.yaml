@@ -23,6 +23,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@main
+        with:
+          persist-credentials: false
 
       - name: Build the docker image
         working-directory: .
